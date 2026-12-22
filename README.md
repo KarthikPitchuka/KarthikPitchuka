@@ -46,7 +46,7 @@ currently_building: Nyaya-AI, an AI legal assistant
 
 **Core tech stack**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,c,cpp,html,css,react,express,mongodb,mysql,git,github,vscode&perline=14" />
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,express,mongodb,mysql,git,github,vscode&perline=12" />
 
 </div>
 
@@ -55,7 +55,6 @@ currently_building: Nyaya-AI, an AI legal assistant
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
 
 ### 🎨 Frontend
 
