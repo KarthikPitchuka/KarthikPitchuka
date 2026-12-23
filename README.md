@@ -107,8 +107,6 @@ currently_building: Nyaya-AI, an AI legal assistant
 
 ![Streak](https://streak-stats.demolab.com/?user=KarthikPitchuka&theme=github-dark-blue&hide_border=false)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KarthikPitchuka&show_icons=true&theme=github-dark&hide_border=false" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarthikPitchuka&layout=compact&theme=github-dark&hide_border=false" />
 
 </div>
 
