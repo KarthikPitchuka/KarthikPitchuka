@@ -50,6 +50,8 @@ currently_building: Nyaya-AI, an AI legal assistant
 
 </div>
 
+<div align="center">
+
 ### 💬 Programming Languages
 
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -73,6 +75,8 @@ currently_building: Nyaya-AI, an AI legal assistant
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Render](https://img.shields.io/badge/RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+</div>
 
 ---
 
