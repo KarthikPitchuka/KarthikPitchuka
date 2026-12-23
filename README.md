@@ -46,7 +46,7 @@ currently_building: Nyaya-AI, an AI legal assistant
 
 **Core tech stack**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,c,cpp,html,css,react,express,mongodb,mysql,git,github,vscode&perline=14" />
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,express,mongodb,mysql,git,github&perline=11" />
 
 </div>
 
@@ -55,8 +55,6 @@ currently_building: Nyaya-AI, an AI legal assistant
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### 🎨 Frontend
 
@@ -74,7 +72,6 @@ currently_building: Nyaya-AI, an AI legal assistant
 
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Render](https://img.shields.io/badge/RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
